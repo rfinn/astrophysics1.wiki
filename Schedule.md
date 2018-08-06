@@ -11,17 +11,121 @@
 
 
 # Week 2 - 9/10
+## Reading
+* Chapter 
+## Content
+* Topics: 
+
+## Homework
+* Chapter 
+* Visit observatory, make observations of Jupiter
 # Week 3 - 9/17
+## Reading
+* Chapter 
+## Content
+* Topics: 
+
+## Homework
+* Chapter 
+* Visit observatory, make observations of Jupiter
 # Week 4 - 9/24
+## Reading
+* Chapter 
+## Content
+* Topics: 
+
+## Homework
+* Chapter 
+* Visit observatory, make observations of Jupiter
 # Week 5 - 10/1
+## Reading
+* Chapter 
+## Content
+* Topics: 
+
+## Homework
+* Chapter 
+* Visit observatory, make observations of Jupiter
 # Week 6 - 10/8
+## Reading
+* Chapter 
+## Content
+* Topics: 
+
+## Homework
+* Chapter 
+* Visit observatory, make observations of Jupiter
 # Week 7 - 10/15
+## Reading
+* Chapter 
+## Content
+* Topics: 
+
+## Homework
+* Chapter 
+* Visit observatory, make observations of Jupiter
 # Week 8 - 10/22
+## Reading
+* Chapter 
+## Content
+* Topics: 
+
+## Homework
+* Chapter 
+* Visit observatory, make observations of Jupiter
 # Week 9 - 10/29
+## Reading
+* Chapter 
+## Content
+* Topics: 
+
+## Homework
+* Chapter 
+* Visit observatory, make observations of Jupiter
 # Week 10 - 11/5
+## Reading
+* Chapter 
+## Content
+* Topics: 
+
+## Homework
+* Chapter 
+* Visit observatory, make observations of Jupiter
 # Week 11 - 11/12
+## Reading
+* Chapter 
+## Content
+* Topics: 
+
+## Homework
+* Chapter 
+* Visit observatory, make observations of Jupiter
 # Week 12 - 11/19
+## Reading
+* Chapter 
+## Content
+* Topics: 
+
+## Homework
+* Chapter 
+* Visit observatory, make observations of Jupiter
 # Week 13 - 11/26
+## Reading
+* Chapter 
+## Content
+* Topics: 
+
+## Homework
+* Chapter 
+* Visit observatory, make observations of Jupiter
 # Week 14 - 12/3
+## Reading
+* Chapter 
+## Content
+* Topics: 
+
+## Homework
+* Chapter 
+* Visit observatory, make observations of Jupiter
 # Week 15 - 12/10
 Final Exams
