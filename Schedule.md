@@ -1,10 +1,15 @@
 # Week 1 - 9/3
+## Reading
+* Chapter 1, Sections 1.1 and 1.2
+
 ## Content
-* Chapter 1
 * Topics: Gravity, Scaling Relations, Dimensional Analysis
+
 ## Homework
 * Chapter 1: problems 1.1, 1.2, 1.5, 1.6
 * Visit observatory, make observations of Jupiter
+
+
 # Week 2 - 9/10
 # Week 3 - 9/17
 # Week 4 - 9/24
